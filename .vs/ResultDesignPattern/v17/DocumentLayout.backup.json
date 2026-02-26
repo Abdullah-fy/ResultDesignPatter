@@ -1,0 +1,256 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|c:\\users\\root\\desktop\\codearea\\resultdesignpattern\\resultdesignpattern\\resultdesignpattern\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|solutionrelative:resultdesignpattern\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|c:\\users\\root\\desktop\\codearea\\resultdesignpattern\\resultdesignpattern\\resultdesignpattern\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|solutionrelative:resultdesignpattern\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|c:\\users\\root\\desktop\\codearea\\resultdesignpattern\\resultdesignpattern\\resultdesignpattern\\repositories\\genaricrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|solutionrelative:resultdesignpattern\\repositories\\genaricrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|c:\\users\\root\\desktop\\codearea\\resultdesignpattern\\resultdesignpattern\\resultdesignpattern\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|solutionrelative:resultdesignpattern\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|c:\\users\\root\\desktop\\codearea\\resultdesignpattern\\resultdesignpattern\\resultdesignpattern\\repositories\\irepositories\\igenaricrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|solutionrelative:resultdesignpattern\\repositories\\irepositories\\igenaricrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|c:\\users\\root\\desktop\\codearea\\resultdesignpattern\\resultdesignpattern\\resultdesignpattern\\repositories\\irepositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|solutionrelative:resultdesignpattern\\repositories\\irepositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|c:\\users\\root\\desktop\\codearea\\resultdesignpattern\\resultdesignpattern\\resultdesignpattern\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|solutionrelative:resultdesignpattern\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|c:\\users\\root\\desktop\\codearea\\resultdesignpattern\\resultdesignpattern\\resultdesignpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|solutionrelative:resultdesignpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|c:\\users\\root\\desktop\\codearea\\resultdesignpattern\\resultdesignpattern\\resultdesignpattern\\utils\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|solutionrelative:resultdesignpattern\\utils\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|c:\\users\\root\\desktop\\codearea\\resultdesignpattern\\resultdesignpattern\\resultdesignpattern\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|solutionrelative:resultdesignpattern\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|c:\\users\\root\\desktop\\codearea\\resultdesignpattern\\resultdesignpattern\\resultdesignpattern\\utils\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|solutionrelative:resultdesignpattern\\utils\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|c:\\users\\root\\desktop\\codearea\\resultdesignpattern\\resultdesignpattern\\resultdesignpattern\\utils\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|solutionrelative:resultdesignpattern\\utils\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|c:\\users\\root\\desktop\\codearea\\resultdesignpattern\\resultdesignpattern\\resultdesignpattern\\models\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AB67D10-18B3-400B-A043-87EF7D8D4B7B}|ResultDesignPattern\\ResultDesignPattern.csproj|solutionrelative:resultdesignpattern\\models\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "ResultDesignPattern\\Controllers\\BookingController.cs",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "ResultDesignPattern\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:47:30.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Services\\BookingService.cs",
+              "RelativeDocumentMoniker": "ResultDesignPattern\\Services\\BookingService.cs",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Services\\BookingService.cs*",
+              "RelativeToolTip": "ResultDesignPattern\\Services\\BookingService.cs*",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAmwDwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T04:47:26.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenaricRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Repositories\\GenaricRepo.cs",
+              "RelativeDocumentMoniker": "ResultDesignPattern\\Repositories\\GenaricRepo.cs",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Repositories\\GenaricRepo.cs",
+              "RelativeToolTip": "ResultDesignPattern\\Repositories\\GenaricRepo.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowD8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T11:10:46.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IGenaricRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Repositories\\IRepositories\\IGenaricRepo.cs",
+              "RelativeDocumentMoniker": "ResultDesignPattern\\Repositories\\IRepositories\\IGenaricRepo.cs",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Repositories\\IRepositories\\IGenaricRepo.cs",
+              "RelativeToolTip": "ResultDesignPattern\\Repositories\\IRepositories\\IGenaricRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T11:04:26.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\utils\\Enums.cs",
+              "RelativeDocumentMoniker": "ResultDesignPattern\\utils\\Enums.cs",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\utils\\Enums.cs",
+              "RelativeToolTip": "ResultDesignPattern\\utils\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:43:36.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Program.cs",
+              "RelativeDocumentMoniker": "ResultDesignPattern\\Program.cs",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Program.cs",
+              "RelativeToolTip": "ResultDesignPattern\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA1wBIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:35:56.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Repositories\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "ResultDesignPattern\\Repositories\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Repositories\\UnitOfWork.cs",
+              "RelativeToolTip": "ResultDesignPattern\\Repositories\\UnitOfWork.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T06:20:29.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\appsettings.json",
+              "RelativeDocumentMoniker": "ResultDesignPattern\\appsettings.json",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\appsettings.json",
+              "RelativeToolTip": "ResultDesignPattern\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-24T02:36:46.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Repositories\\IRepositories\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "ResultDesignPattern\\Repositories\\IRepositories\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Repositories\\IRepositories\\IUnitOfWork.cs",
+              "RelativeToolTip": "ResultDesignPattern\\Repositories\\IRepositories\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T06:20:20.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\utils\\Result.cs",
+              "RelativeDocumentMoniker": "ResultDesignPattern\\utils\\Result.cs",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\utils\\Result.cs",
+              "RelativeToolTip": "ResultDesignPattern\\utils\\Result.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA9wBYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:51:06.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ResultDesignPattern\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Models\\User.cs",
+              "RelativeToolTip": "ResultDesignPattern\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T06:14:56.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Error.cs",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\utils\\Error.cs",
+              "RelativeDocumentMoniker": "ResultDesignPattern\\utils\\Error.cs",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\utils\\Error.cs",
+              "RelativeToolTip": "ResultDesignPattern\\utils\\Error.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:45:51.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Models\\DBContext.cs",
+              "RelativeDocumentMoniker": "ResultDesignPattern\\Models\\DBContext.cs",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\CodeArea\\ResultDesignPattern\\ResultDesignPattern\\ResultDesignPattern\\Models\\DBContext.cs",
+              "RelativeToolTip": "ResultDesignPattern\\Models\\DBContext.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA8wBsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:34:57.651Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
